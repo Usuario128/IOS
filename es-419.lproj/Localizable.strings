@@ -1,0 +1,10 @@
+/* 
+  Localizable.strings
+  parcialuno
+
+  Created by win603 on 20/08/25.
+  
+*/
+"hello" = "hola compadre";
+"name" = "tu nombre es";
+"age" = "su edad es: ";
